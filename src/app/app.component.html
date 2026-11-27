@@ -1,0 +1,31 @@
+<header class="bg-dark text-white py-3">
+  <div class="container">
+    <div class="d-flex align-items-center">
+      <div class="logo me-3">
+        <img src="assets/logo.png" alt="ENASBA logo" width="40" height="40" onerror="this.style.display='none'">
+        <span class="fs-4 fw-bold">Espace ENNASBA</span>
+      </div>
+      <nav>
+        <ul class="nav mb-0">
+          <li class="nav-item"><a class="nav-link text-white" routerLink="/gestion-produits">Gestion Produits</a></li>
+          <li class="nav-item"><a class="nav-link text-white" routerLink="/ajout-produit">Nouveau Produit</a></li>
+          <li class="nav-item"><a class="nav-link text-white" routerLink="/about">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<div id="Presentation" class="py-5 text-center bg-light">
+  <div class="container">
+    <h1 class="display-5 fw-bold">Bienvenue à espace ENNASBA</h1>
+  </div>
+</div>
+
+<router-outlet />
+
+<footer class="bg-dark text-white py-3 text-center">
+  <div class="container">
+    <p class="mb-0 small">2026 © Nagara</p>
+  </div>
+</footer>

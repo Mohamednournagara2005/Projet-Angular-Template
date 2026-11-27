@@ -1,0 +1,55 @@
+<div class="container py-4">
+  <h2 class="mb-4 text-center">Ajouter un Produit</h2>
+
+  <form (ngSubmit)="ajouterProduit()" novalidate>
+    <div class="row g-3">
+      <div class="col-md-6">
+        <label for="name" class="form-label">Nom du produit *</label>
+        <input type="text" class="form-control" id="name" name="name" [(ngModel)]="produit.name" required>
+        <div *ngIf="showFormErrors && !produit.name" class="invalid-feedback">Le nom est obligatoire.</div>
+      </div>
+
+      <div class="col-md-6">
+        <label for="category" class="form-label">Categorie *</label>
+        <input type="text" class="form-control" id="category" name="category" [(ngModel)]="produit.category" placeholder="ex: Running, Basketball..." required>
+        <div *ngIf="showFormErrors && !produit.category" class="invalid-feedback">La categorie est obligatoire.</div>
+      </div>
+
+      <div class="col-md-6">
+        <label for="description" class="form-label">Description *</label>
+        <textarea class="form-control" id="description" name="description" rows="3" [(ngModel)]="produit.description" required></textarea>
+        <div *ngIf="showFormErrors && !produit.description" class="invalid-feedback">La description est obligatoire.</div>
+      </div>
+
+      <div class="col-md-3">
+        <label for="price" class="form-label">Prix *</label>
+        <input type="number" class="form-control" id="price" name="price" step="0.01" [(ngModel)]="produit.price" required>
+        <div *ngIf="showFormErrors && (!produit.price || produit.price <= 0)" class="invalid-feedback">Prix invalide (positif).</div>
+      </div>
+
+      <div class="col-md-3">
+        <label for="currency" class="form-label">Devise *</label>
+        <input type="text" class="form-control" id="currency" name="currency" [(ngModel)]="produit.currency" value="USD" required>
+        <div *ngIf="showFormErrors && !produit.currency" class="invalid-feedback">La devise est obligatoire.</div>
+      </div>
+
+      <div class="col-md-3">
+        <label for="stock" class="form-label">Stock *</label>
+        <input type="number" class="form-control" id="stock" name="stock" [(ngModel)]="produit.stock" required>
+        <div *ngIf="showFormErrors && (!produit.stock && produit.stock !== 0)" class="invalid-feedback">Stock invalide.</div>
+        <div *ngIf="showFormErrors && produit.stock < 0" class="invalid-feedback">Le stock doit etre positif.</div>
+      </div>
+
+      <div class="col-md-6">
+        <label for="images" class="form-label">Images (séparez par des virgules)</label>
+        <input type="text" class="form-control" id="images" name="images" [(ngModel)]="imagesInput" placeholder="https://exemple.com/image1.jpg, https://...">
+        <div class="form-text">Entrez une ou plusieurs URLs d'images séparées par des virgules.</div>
+      </div>
+    </div>
+
+    <div class="mt-4">
+      <button type="submit" class="btn btn-success">Ajouter le produit</button>
+      <a routerLink="/gestion-produits" class="btn btn-outline-secondary ms-2">Annuler</a>
+    </div>
+  </form>
+</div>
