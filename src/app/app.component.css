@@ -1,0 +1,44 @@
+/* Espace ENNASBA - Simple, clean style */
+
+/* Header */
+header {
+  border-bottom: 2px solid #333;
+}
+
+.logo img {
+  border-radius: 4px;
+}
+
+.logo span {
+  letter-spacing: 0.5px;
+}
+
+nav .nav-link {
+  font-weight: 500;
+  font-size: 1rem;
+  padding: 0.5rem 1rem;
+  transition: color 0.2s;
+}
+
+nav .nav-link:hover {
+  color: #ffc107 !important;
+}
+
+/* Presentation block */
+#Presentation {
+  border-bottom: 1px solid #ddd;
+}
+
+#Presentation h1 {
+  color: #333;
+}
+
+#Presentation .fs-1 {
+  color: #ffc107;
+}
+
+/* Footer */
+footer {
+  border-top: 1px solid #444;
+  font-size: 0.9rem;
+}

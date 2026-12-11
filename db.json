@@ -1,0 +1,115 @@
+{
+  "products": [
+    {
+      "id": "prod001",
+      "name": "Chaussure de running Nike Air Zoom",
+      "description": "Chaussure de running légère et confortable pour le quotidien, avec amorti réactif.",
+      "price": 129.99,
+      "currency": "Dt",
+      "stock": 25,
+      "category": "Running",
+      "images": ["https://images.unsplash.com/photo-1542291026-7eec264c27ff?fm=jpg&q=60&w=400&auto=format&fit=crop"]
+    },
+    {
+      "id": "prod002",
+      "name": "Chaussure de basketball Adidas Harden",
+      "description": "Chaussure de basketball avec maintien de la cheville pour les joueurs intenses.",
+      "price": 149.99,
+      "currency": "Dt",
+      "stock": 18,
+      "category": "Basketball",
+      "images": ["https://plus.unsplash.com/premium_photo-1682435561654-20d84cef00eb?fm=jpg&q=60&w=400&auto=format&fit=crop"]
+    },
+    {
+      "id": "prod003",
+      "name": "Chaussure de trail Salomon Speedcross",
+      "description": "Chaussure de trail pour les terrains techniques et boueux, accroche maximale.",
+      "price": 139.99,
+      "currency": "Dt",
+      "stock": 12,
+      "category": "Trail",
+      "images": ["https://images.unsplash.com/photo-1786970523026-a124d3b097fd?fm=jpg&q=60&w=400&auto=format&fit=crop"]
+    },
+    {
+      "id": "prod004",
+      "name": "Chaussure de football Nike Mercurial",
+      "description": "Chaussure de football à crampons pour vitesse et contrôle du ballon.",
+      "price": 119.99,
+      "currency": "Dt",
+      "stock": 30,
+      "category": "Football",
+      "images": ["https://plus.unsplash.com/premium_photo-1682125177822-63c27a3830ea?fm=jpg&q=60&w=400&auto=format&fit=crop"]
+    },
+    {
+      "id": "prod005",
+      "name": "Chaussure de fitness Reebok Nano",
+      "description": "Chaussure de fitness polyvalente pour le cross-training et la musculation.",
+      "price": 99.99,
+      "currency": "Dt",
+      "stock": 22,
+      "category": "Fitness",
+      "images": ["https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?fm=jpg&q=60&w=400&auto=format&fit=crop"]
+    },
+    {
+      "id": "prod006",
+      "name": "Chaussure de marche New Balance",
+      "description": "Chaussure de marche confortable pour les longues distances au quotidien.",
+      "price": 89.99,
+      "currency": "Dt",
+      "stock": 40,
+      "category": "Marche",
+      "images": ["https://images.unsplash.com/photo-1761511110765-7c26f5412ebd?fm=jpg&q=60&w=400&auto=format&fit=crop"]
+    },
+    {
+      "id": "prod007",
+      "name": "Chaussure de skate Vans Old Skool",
+      "description": "Chaussure de skate classique avec semelle adhérente et style intemporel.",
+      "price": 69.99,
+      "currency": "Dt",
+      "stock": 35,
+      "category": "Skate",
+      "images": ["https://plus.unsplash.com/premium_photo-1792700261857-ac73c4944ef9?fm=jpg&q=60&w=400&auto=format&fit=crop"]
+    },
+    {
+      "id": "prod008",
+      "name": "Chaussure de tennis Asics Gel-Resolution",
+      "description": "Chaussure de tennis avec stabilité latérale pour les changements de direction rapides.",
+      "price": 124.99,
+      "currency": "Dt",
+      "stock": 15,
+      "category": "Tennis",
+      "images": ["https://images.unsplash.com/photo-1777987601471-22def6494460?fm=jpg&q=60&w=400&auto=format&fit=crop"]
+    },
+    {
+      "id": "prod009",
+      "name": "Chaussure de running Puma Deviate",
+      "description": "Chaussure de running avec plaque carbone pour la performance en compétition.",
+      "price": 159.99,
+      "currency": "Dt",
+      "stock": 10,
+      "category": "Running",
+      "images": ["https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?fm=jpg&q=60&w=400&auto=format&fit=crop"]
+    },
+    {
+      "id": "prod010",
+      "name": "Chaussure de randonnée Quechua MH500",
+      "description": "Chaussure de randonnée imperméable pour la montagne et les sentiers humides.",
+      "price": 79.99,
+      "currency": "Dt",
+      "stock": 28,
+      "category": "Randonnée",
+      "images": ["https://images.unsplash.com/photo-1549298916-b41d501d3772?fm=jpg&q=60&w=400&auto=format&fit=crop"]
+    }
+  ],
+  "categories": [
+    { "id": "cat1", "name": "Running" },
+    { "id": "cat2", "name": "Basketball" },
+    { "id": "cat3", "name": "Trail" },
+    { "id": "cat4", "name": "Football" },
+    { "id": "cat5", "name": "Fitness" },
+    { "id": "cat6", "name": "Marche" },
+    { "id": "cat7", "name": "Skate" },
+    { "id": "cat8", "name": "Tennis" },
+    { "id": "cat9", "name": "Randonnée" }
+  ]
+}

@@ -1,0 +1,67 @@
+/* Gestion des Produits - Simple, clean style */
+
+.card {
+  border: 1px solid #ddd;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.card-img-top {
+  border-top-left-radius: 0.5rem;
+  border-top-right-radius: 0.5rem;
+  height: 200px;
+  object-fit: cover;
+  background-color: #f8f9fa;
+}
+
+.card-body {
+  padding: 1rem;
+}
+
+.card-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.card-text {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.card-footer {
+  border-top: 1px solid #eee;
+  background-color: #fafafa;
+  padding: 0.75rem;
+}
+
+.card-footer .form-control,
+.card-footer .form-control-sm {
+  font-size: 0.875rem;
+}
+
+/* Search input */
+input[type="text"].form-control {
+  max-width: 400px;
+  margin: 0 auto;
+  font-size: 0.95rem;
+}
+
+/* Action buttons */
+.btn-warning {
+  border-color: #ffc107;
+}
+
+.btn-danger {
+  border-color: #dc3545;
+}
+
+/* Empty state */
+.text-center.py-5 {
+  color: #666;
+  font-size: 1.1rem;
+}
